@@ -2,6 +2,30 @@
 
 Newest entry first. Every tool ends a task with this block, and it gets logged here.
 
+## 26 Dec 2026: menu-to-website, day 1
+
+- **Tool:** ChatGPT in Chrome
+- **Task:** Write a one-page PRD, a JSON schema and 10 made-up menus with correct answers
+- **Result:** done, not yet reviewed by a second tool
+- **Evidence:** menu-day-1.zip in the chat Create PRD and menus. ChatGPT reports that all checks passed. Weak spot: only 22 dishes across the 10 menus, too few for a fair accuracy score
+- **Next step:** Grow each menu to at least 8 dishes, then have Grok attack the PRD and menus
+
+## 26 Dec 2026: Highwater, day 1
+
+- **Tool:** ChatGPT desktop
+- **Task:** Write 30 made-up coding-agent runs with the right decision for each
+- **Result:** done, not yet reviewed by a second tool
+- **Evidence:** runs.json and schema.json in the chat Create Synthetic JSON Runs. ChatGPT reports that all 30 match the schema. Weak spot: the answers follow the same rule they will test (warn at $0.30, pause at $0.60), so they do not prove the rule is right
+- **Next step:** Grok labels the 30 runs without seeing the answers, then compare the two
+
+## 26 Dec 2026: new product line-up
+
+- **Tool:** Claude
+- **Task:** Sort every idea and choose two products to build side by side
+- **Result:** done
+- **Evidence:** Highwater and Menu-to-website are active, a study tool is next. Jobhuntz is no longer part of the factory
+- **Next step:** One small task on each product every day
+
 ## 26 Dec 2026: factory template files
 
 - **Tool:** ChatGPT desktop
